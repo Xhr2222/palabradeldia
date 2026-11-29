@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-11-29",
+            "palabra": "ramen",
+            "url": "https://dle.rae.es/ramen",
+            "definicion": "Sopa típica de la cocina japonesa cuyos principales ingredientes son los fideos chinos y las verduras, y que puede llevar también huevo, carne o pescado."
+        },
+        {
             "fecha": "2026-11-28",
             "palabra": "acitronar",
             "url": "https://dle.rae.es/acitronar",
