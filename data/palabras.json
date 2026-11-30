@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-11-30",
+            "palabra": "pololo",
+            "url": "https://dle.rae.es/pololo",
+            "definicion": "Pantalón corto, generalmente bombacho, que usan los niños pequeños."
+        },
+        {
             "fecha": "2026-11-29",
             "palabra": "ramen",
             "url": "https://dle.rae.es/ramen",

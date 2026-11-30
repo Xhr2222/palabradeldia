@@ -1,0 +1,59 @@
+{
+    "entradas": [
+        {
+            "lema": "pololo¹",
+            "etimologia": "",
+            "acepciones": [
+                {
+                    "numero": "1.a.",
+                    "marcas": "m.",
+                    "definicion": "Pantalón corto, generalmente bombacho, que usan los niños pequeños.",
+                    "ejemplos": [],
+                    "notas": [
+                        "U. m. en pl. con el mismo significado que en sing."
+                    ]
+                },
+                {
+                    "numero": "1.b.",
+                    "marcas": "m. pl.",
+                    "definicion": "Pantalones bombachos cortos que se ponen debajo de la falda y la enagua, y forman parte de algunos trajes regionales femeninos.",
+                    "ejemplos": [],
+                    "notas": []
+                },
+                {
+                    "numero": "1.c.",
+                    "marcas": "m.",
+                    "definicion": "Pantalón bombacho corto usado por niñas y mujeres para hacer gimnasia.",
+                    "ejemplos": [],
+                    "notas": [
+                        "U. m. en pl. con el mismo significado que en sing. El uniforme de gimnasia del colegio incluía unos pololos."
+                    ]
+                }
+            ],
+            "formas": []
+        },
+        {
+            "lema": "pololo², polola",
+            "etimologia": "De or. mapuche.",
+            "acepciones": [
+                {
+                    "numero": "1.",
+                    "marcas": "m. y f. Bolivia Chile",
+                    "definicion": "Persona que mantiene con otra una relación afectiva menos formal que el noviazgo.",
+                    "ejemplos": [
+                        "A los quince años tuvo su primer pololo."
+                    ],
+                    "notas": []
+                },
+                {
+                    "numero": "2.",
+                    "marcas": "pololo m. Chile",
+                    "definicion": "Insecto coleóptero, como de un centímetro y medio, de color verde intenso o café oscuro, élitros cortos, cabeza pequeña y caparazón duro y liso, y que al volar produce un zumbido como el moscardón.",
+                    "ejemplos": [],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}
