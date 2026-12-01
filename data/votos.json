@@ -1,6 +1,186 @@
 {
     "votos": [
         {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Aarón",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Adrián",
+            "palabra": "archiperres"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Alberto",
+            "palabra": "archiperres"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Alelo",
+            "palabra": "archiperres"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Carralero",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Carrascosa",
+            "palabra": "noctambular"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Chapo",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Dani",
+            "palabra": "archiperres"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Diego",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Faco",
+            "palabra": "piola"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Gabriel",
+            "palabra": "secreter"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Guillermo",
+            "palabra": "noctambular"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Juan",
+            "palabra": "archiperres"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Juan DFe",
+            "palabra": "archiperres"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Laura Arcas",
+            "palabra": "noctambular"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Lidia",
+            "palabra": "noctambular"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Lucía",
+            "palabra": "piola"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Marta",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Miguel",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Nacho",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Olga",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Pablo Gascu",
+            "palabra": "noctambular"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Palomero",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Pedro",
+            "palabra": "noctambular"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Rocio",
+            "palabra": "noctambular"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Rubio",
+            "palabra": "noctambular"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Samu rayos",
+            "palabra": "piperina"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Samuel",
+            "palabra": "plúteo"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Sara",
+            "palabra": "archiperres"
+        },
+        {
+            "tipo": "mes",
+            "periodo": "2026-11",
+            "usuario": "Silvia",
+            "palabra": "noctambular"
+        },
+        {
             "tipo": "semana",
             "periodo": "2026-11-09",
             "usuario": "Aarón",

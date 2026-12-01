@@ -1,0 +1,20 @@
+{
+    "entradas": [
+        {
+            "lema": "aliciente",
+            "etimologia": "Del lat. alliciens, -entis, part. pres. act. de allicĕre 'atraer, cautivar'.",
+            "acepciones": [
+                {
+                    "numero": "1.",
+                    "marcas": "m.",
+                    "definicion": "Atractivo o incentivo.",
+                    "ejemplos": [
+                        "Sin duda el mayor aliciente del concurso era el premio del coche. El clima benigno y la suculenta gastronomía de la zona sirven de aliciente al turismo."
+                    ],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}
