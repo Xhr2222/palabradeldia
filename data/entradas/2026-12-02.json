@@ -1,0 +1,29 @@
+{
+    "entradas": [
+        {
+            "lema": "mensajear",
+            "etimologia": "",
+            "acepciones": [
+                {
+                    "numero": "1.a.",
+                    "marcas": "intr.",
+                    "definicion": "Comunicarse por medio de mensajes escritos a través de un teléfono celular.",
+                    "ejemplos": [
+                        "Hay personas que mensajean conduciendo."
+                    ],
+                    "notas": []
+                },
+                {
+                    "numero": "1.b.",
+                    "marcas": "tr.",
+                    "definicion": "Enviar a alguien mensajes escritos a través de un teléfono celular.",
+                    "ejemplos": [
+                        "Van a mensajear la lista de invitados."
+                    ],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}

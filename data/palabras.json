@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-02",
+            "palabra": "mensajear",
+            "url": "https://dle.rae.es/mensajear",
+            "definicion": "Comunicarse por medio de mensajes escritos a través de un teléfono celular."
+        },
+        {
             "fecha": "2026-12-01",
             "palabra": "aliciente",
             "url": "https://dle.rae.es/aliciente",
