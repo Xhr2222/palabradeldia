@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-03",
+            "palabra": "ceramida",
+            "url": "https://dle.rae.es/ceramida",
+            "definicion": "Lípido que se encuentra en diferentes tejidos biológicos."
+        },
+        {
             "fecha": "2026-12-02",
             "palabra": "mensajear",
             "url": "https://dle.rae.es/mensajear",

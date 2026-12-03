@@ -1,0 +1,25 @@
+{
+    "entradas": [
+        {
+            "lema": "ceramida",
+            "etimologia": "Adapt. del al. Ceramid, y este del lat. cera 'cera' y el al. Amid 'amida'.",
+            "acepciones": [
+                {
+                    "numero": "1.a.",
+                    "marcas": "f. Bioquímica",
+                    "definicion": "Lípido que se encuentra en diferentes tejidos biológicos.",
+                    "ejemplos": [],
+                    "notas": []
+                },
+                {
+                    "numero": "1.b.",
+                    "marcas": "f.",
+                    "definicion": "Compuesto de ceramida (➝ 1a) empleado en dermatología y cosmética como hidratante.",
+                    "ejemplos": [],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}
