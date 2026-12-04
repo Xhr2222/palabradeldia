@@ -1,0 +1,20 @@
+{
+    "entradas": [
+        {
+            "lema": "ultrasonido",
+            "etimologia": "De ultra- y sonido.",
+            "acepciones": [
+                {
+                    "numero": "1.",
+                    "marcas": "m.",
+                    "definicion": "Sonido cuya frecuencia de vibraciones es superior al límite perceptible por el oído humano. Tiene muchas aplicaciones industriales y se emplea en medicina.",
+                    "ejemplos": [
+                        "La ecografía se realiza con haces de ultrasonidos. El murciélago emite ultrasonidos para detectar obstáculos y orientarse."
+                    ],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}

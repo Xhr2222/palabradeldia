@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-04",
+            "palabra": "ultrasonido",
+            "url": "https://dle.rae.es/ultrasonido",
+            "definicion": "Sonido cuya frecuencia de vibraciones es superior al límite perceptible por el oído humano. Tiene muchas aplicaciones industriales y se emplea en medicina."
+        },
+        {
             "fecha": "2026-12-03",
             "palabra": "ceramida",
             "url": "https://dle.rae.es/ceramida",
