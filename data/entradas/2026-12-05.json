@@ -1,0 +1,27 @@
+{
+    "entradas": [
+        {
+            "lema": "ultramar",
+            "etimologia": "De ultra- y mar.",
+            "acepciones": [
+                {
+                    "numero": "1.",
+                    "marcas": "m.",
+                    "definicion": "País o sitio que está de la otra parte del mar, considerado desde el punto en que se habla.",
+                    "ejemplos": [
+                        "La pequeña isla de Reunión es un departamento de ultramar francés. Los españoles introdujeron en Europa productos de ultramar, como el tomate y la patata."
+                    ],
+                    "notas": []
+                },
+                {
+                    "numero": "2.",
+                    "marcas": "m.",
+                    "definicion": "azul de ultramar.",
+                    "ejemplos": [],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}

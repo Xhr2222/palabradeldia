@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-05",
+            "palabra": "ultramar",
+            "url": "https://dle.rae.es/ultramar",
+            "definicion": "País o sitio que está de la otra parte del mar, considerado desde el punto en que se habla."
+        },
+        {
             "fecha": "2026-12-04",
             "palabra": "ultrasonido",
             "url": "https://dle.rae.es/ultrasonido",
