@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-06",
+            "palabra": "friaje",
+            "url": "https://dle.rae.es/friaje",
+            "definicion": "Fenómeno climático propio de la Amazonía caracterizado por un descenso repentino de la temperatura a causa de los vientos provenientes del sur."
+        },
+        {
             "fecha": "2026-12-05",
             "palabra": "ultramar",
             "url": "https://dle.rae.es/ultramar",
