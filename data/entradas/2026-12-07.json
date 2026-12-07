@@ -1,0 +1,73 @@
+{
+    "entradas": [
+        {
+            "lema": "guagua¹",
+            "etimologia": "Etim. disc.",
+            "acepciones": [
+                {
+                    "numero": "1.",
+                    "marcas": "f.",
+                    "definicion": "Cosa baladí.",
+                    "ejemplos": [],
+                    "notas": []
+                },
+                {
+                    "numero": "2.",
+                    "marcas": "f. Cuba España regional o dialectal Guatemala Guinea Ecuatorial Puerto Rico República Dominicana",
+                    "definicion": "Vehículo automotor que presta servicio urbano o interurbano en un itinerario fijo.",
+                    "ejemplos": [
+                        "Una parada de guaguas."
+                    ],
+                    "notas": []
+                },
+                {
+                    "numero": "3.",
+                    "marcas": "f. Cuba República Dominicana",
+                    "definicion": "Nombre genérico de numerosas especies de insectos hemípteros, pequeños, de color blanco o gris, que atacan a numerosas plantas, especialmente a los cítricos, y llegan a destruirlos.",
+                    "ejemplos": [],
+                    "notas": []
+                }
+            ],
+            "formas": [
+                {
+                    "forma": "de guagua",
+                    "variantes": "",
+                    "acepciones": [
+                        {
+                            "numero": "1.",
+                            "marcas": "loc. adv. coloquial",
+                            "definicion": "de balde.",
+                            "ejemplos": [],
+                            "notas": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "lema": "guagua²",
+            "etimologia": "Del quechua wáwa.",
+            "acepciones": [
+                {
+                    "numero": "1.a.",
+                    "marcas": "f. Argentina Bolivia Chile Colombia Ecuador Perú",
+                    "definicion": "Niño que aún está en la lactancia.",
+                    "ejemplos": [
+                        "Me cantaba canciones de cuna cuando era una guagua."
+                    ],
+                    "notas": [
+                        "En Ecuador, u. c. m. y f."
+                    ]
+                },
+                {
+                    "numero": "1.b.",
+                    "marcas": "f. Ecuador Perú",
+                    "definicion": "Pan dulce con forma de niño.",
+                    "ejemplos": [],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}

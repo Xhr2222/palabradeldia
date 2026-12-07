@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-07",
+            "palabra": "guagua",
+            "url": "https://dle.rae.es/guagua",
+            "definicion": "Cosa baladí."
+        },
+        {
             "fecha": "2026-12-06",
             "palabra": "friaje",
             "url": "https://dle.rae.es/friaje",
