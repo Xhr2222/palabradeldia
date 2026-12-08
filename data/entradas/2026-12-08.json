@@ -1,0 +1,36 @@
+{
+    "entradas": [
+        {
+            "lema": "sobrecoger",
+            "etimologia": "",
+            "acepciones": [
+                {
+                    "numero": "1.a.",
+                    "marcas": "tr.",
+                    "definicion": "Causar impresión o susto a alguien.",
+                    "ejemplos": [
+                        "La grandiosidad del edificio sobrecoge al visitante. Aquellos golpes en la puerta de su casa la sobrecogieron."
+                    ],
+                    "notas": []
+                },
+                {
+                    "numero": "1.b.",
+                    "marcas": "prnl.",
+                    "definicion": "Sorprenderse, intimidarse.",
+                    "ejemplos": [
+                        "Al ver las imágenes del terremoto, nos sobrecogimos."
+                    ],
+                    "notas": []
+                },
+                {
+                    "numero": "1.c.",
+                    "marcas": "tr. poco usado",
+                    "definicion": "Coger de repente y desprevenido a alguien.",
+                    "ejemplos": [],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}

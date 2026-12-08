@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-08",
+            "palabra": "sobrecoger",
+            "url": "https://dle.rae.es/sobrecoger",
+            "definicion": "Causar impresión o susto a alguien."
+        },
+        {
             "fecha": "2026-12-07",
             "palabra": "guagua",
             "url": "https://dle.rae.es/guagua",
