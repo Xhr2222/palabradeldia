@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-09",
+            "palabra": "incandescencia",
+            "url": "https://dle.rae.es/incandescencia",
+            "definicion": "Cualidad de incandescente."
+        },
+        {
             "fecha": "2026-12-08",
             "palabra": "sobrecoger",
             "url": "https://dle.rae.es/sobrecoger",
