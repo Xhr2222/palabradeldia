@@ -1,0 +1,38 @@
+{
+    "entradas": [
+        {
+            "lema": "discotequero, discotequera",
+            "etimologia": "",
+            "acepciones": [
+                {
+                    "numero": "1.a.",
+                    "marcas": "adj.",
+                    "definicion": "Perteneciente o relativo a la discoteca.",
+                    "ejemplos": [],
+                    "notas": []
+                },
+                {
+                    "numero": "1.b.",
+                    "marcas": "adj.",
+                    "definicion": "Propio de la discoteca.",
+                    "ejemplos": [
+                        "Música discotequera."
+                    ],
+                    "notas": []
+                },
+                {
+                    "numero": "1.c.",
+                    "marcas": "adj.",
+                    "definicion": "Dicho de una persona, que frecuenta las discotecas.",
+                    "ejemplos": [
+                        "Jóvenes discotequeros."
+                    ],
+                    "notas": [
+                        "U. t. c. s."
+                    ]
+                }
+            ],
+            "formas": []
+        }
+    ]
+}

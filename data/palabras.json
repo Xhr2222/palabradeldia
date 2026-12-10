@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-10",
+            "palabra": "discotequero, discotequera",
+            "url": "https://dle.rae.es/discotequero",
+            "definicion": "Perteneciente o relativo a la discoteca."
+        },
+        {
             "fecha": "2026-12-09",
             "palabra": "incandescencia",
             "url": "https://dle.rae.es/incandescencia",
