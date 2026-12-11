@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-11",
+            "palabra": "quitrín",
+            "url": "https://dle.rae.es/quitr%C3%ADn",
+            "definicion": "Carruaje abierto, de dos ruedas, con una sola fila de asientos y cubierta de fuelle, que se usó en varios países de América."
+        },
+        {
             "fecha": "2026-12-10",
             "palabra": "discotequero, discotequera",
             "url": "https://dle.rae.es/discotequero",
