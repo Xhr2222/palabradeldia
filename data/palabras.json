@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-12",
+            "palabra": "verdeceledón",
+            "url": "https://dle.rae.es/verdeceled%C3%B3n",
+            "definicion": "Dicho de un color, verde claro."
+        },
+        {
             "fecha": "2026-12-11",
             "palabra": "quitrín",
             "url": "https://dle.rae.es/quitr%C3%ADn",

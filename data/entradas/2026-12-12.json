@@ -1,0 +1,27 @@
+{
+    "entradas": [
+        {
+            "lema": "verdeceledón",
+            "etimologia": "Del fr. vert-céladon.",
+            "acepciones": [
+                {
+                    "numero": "1.a.",
+                    "marcas": "adj.",
+                    "definicion": "Dicho de un color, verde claro.",
+                    "ejemplos": [],
+                    "notas": [
+                        "U. t. c. s. m."
+                    ]
+                },
+                {
+                    "numero": "1.b.",
+                    "marcas": "adj.",
+                    "definicion": "De color verdeceledón (➝ 1a).",
+                    "ejemplos": [],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}
