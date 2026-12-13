@@ -1,0 +1,31 @@
+{
+    "entradas": [
+        {
+            "lema": "pinito",
+            "etimologia": "Del dim. de pino².",
+            "acepciones": [
+                {
+                    "numero": "1.a.",
+                    "marcas": "m.",
+                    "definicion": "Cada uno de los primeros pasos que da el niño o el convaleciente.",
+                    "ejemplos": [
+                        "Todos esperan el primer pinito del crío."
+                    ],
+                    "notas": [
+                        "U. m. en pl. El bebé ha empezado a hacer sus pinitos."
+                    ]
+                },
+                {
+                    "numero": "1.b.",
+                    "marcas": "m. pl.",
+                    "definicion": "Primeros pasos que se dan en algún arte o ciencia.",
+                    "ejemplos": [
+                        "Hizo sus primeros pinitos como actor con un grupo de teatro universitario."
+                    ],
+                    "notas": []
+                }
+            ],
+            "formas": []
+        }
+    ]
+}

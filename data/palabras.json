@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-13",
+            "palabra": "pinito",
+            "url": "https://dle.rae.es/pinito",
+            "definicion": "Cada uno de los primeros pasos que da el niño o el convaleciente."
+        },
+        {
             "fecha": "2026-12-12",
             "palabra": "verdeceledón",
             "url": "https://dle.rae.es/verdeceled%C3%B3n",
