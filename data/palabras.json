@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-14",
+            "palabra": "emergencia",
+            "url": "https://dle.rae.es/emergencia",
+            "definicion": "Suceso, accidente que sobreviene."
+        },
+        {
             "fecha": "2026-12-13",
             "palabra": "pinito",
             "url": "https://dle.rae.es/pinito",

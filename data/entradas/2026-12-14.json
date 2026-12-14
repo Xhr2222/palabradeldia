@@ -1,0 +1,73 @@
+{
+    "entradas": [
+        {
+            "lema": "emergencia",
+            "etimologia": "Der. del lat. emergens, -entis 'emergente'.",
+            "acepciones": [
+                {
+                    "numero": "1.a.",
+                    "marcas": "f.",
+                    "definicion": "Suceso, accidente que sobreviene.",
+                    "ejemplos": [],
+                    "notas": []
+                },
+                {
+                    "numero": "1.b.",
+                    "marcas": "f.",
+                    "definicion": "Situación de peligro o desastre que requiere una acción inmediata.",
+                    "ejemplos": [
+                        "En caso de emergencia, hay que evacuar el edificio."
+                    ],
+                    "notas": []
+                },
+                {
+                    "numero": "2.a.",
+                    "marcas": "f. Ecuador Guatemala Nicaragua Puerto Rico República Dominicana Venezuela",
+                    "definicion": "Sección de los hospitales en que se atiende a los enfermos y heridos graves que necesitan cuidados médicos inmediatos.",
+                    "ejemplos": [],
+                    "notas": []
+                },
+                {
+                    "numero": "2.b.",
+                    "marcas": "f. Ecuador Guatemala Nicaragua Puerto Rico República Dominicana Venezuela",
+                    "definicion": "Atención médica que se recibe en la emergencia (➝ 2a) de un hospital.",
+                    "ejemplos": [],
+                    "notas": []
+                },
+                {
+                    "numero": "3.",
+                    "marcas": "f.",
+                    "definicion": "Acción y efecto de emerger.",
+                    "ejemplos": [
+                        "La emergencia de nuevas tecnologías revoluciona las comunicaciones."
+                    ],
+                    "notas": []
+                },
+                {
+                    "numero": "4.",
+                    "marcas": "f. Puerto Rico República Dominicana",
+                    "definicion": "freno de mano.",
+                    "ejemplos": [],
+                    "notas": []
+                }
+            ],
+            "formas": [
+                {
+                    "forma": "de emergencia",
+                    "variantes": "",
+                    "acepciones": [
+                        {
+                            "numero": "1.",
+                            "marcas": "loc. adj.",
+                            "definicion": "Que se lleva a cabo o sirve para salir de una situación de apuro o peligro.",
+                            "ejemplos": [
+                                "Están señalizadas las salidas de emergencia. Revisan las puertas de emergencia."
+                            ],
+                            "notas": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
