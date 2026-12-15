@@ -1,6 +1,12 @@
 {
     "dias": [
         {
+            "fecha": "2026-12-15",
+            "palabra": "galantina",
+            "url": "https://dle.rae.es/galantina",
+            "definicion": "Fiambre de carne blanca rellena con otro tipo de carne y recubierta de gelatina."
+        },
+        {
             "fecha": "2026-12-14",
             "palabra": "emergencia",
             "url": "https://dle.rae.es/emergencia",
